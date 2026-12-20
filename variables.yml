@@ -15,5 +15,4 @@ pgbouncerversion: '1.26.1'
 pgbackrestversion: '2.60.1'
 
 date:
-  19_1_1: TBD
   19_0_1: 2026-11-19
