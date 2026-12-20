@@ -38,7 +38,6 @@ jobs:
           git config --global url."https://percona-platform-robot:${ROBOT_TOKEN}@github.com".insteadOf "https://github.com"
           git config user.name "GitHub Action"
           git config user.email "github-action@users.noreply.github.com"
-          git config user.password "${ROBOT_TOKEN}"
           echo "GIT_USER=percona-platform-robot:${ROBOT_TOKEN}" >> $GITHUB_ENV
 
       #Set up MkDocs
